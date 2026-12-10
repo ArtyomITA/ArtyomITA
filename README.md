@@ -6,11 +6,16 @@
   <a href="https://www.linkedin.com/in/adrian-ciprian-iancu-a2a477391"><img src="https://img.shields.io/badge/LinkedIn-Adrian%20Ciprian%20Iancu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://huggingface.co/adriandj3"><img src="https://img.shields.io/badge/Hugging%20Face-adriandj3-FFCC4D?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
   <a href="https://www.instagram.com/artyomita"><img src="https://img.shields.io/badge/Instagram-artyomita-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.tiktok.com/@artyomita"><img src="https://img.shields.io/badge/TikTok-artyomita-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
+  <a href="https://www.youtube.com/@artyomadriandj3"><img src="https://img.shields.io/badge/YouTube-artyomadriandj3-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
-- 🛰️ **[Vergilius](https://github.com/ArtyomITA/vergilius)**, a local OSINT assistant: one model, **LFM3 1C** (my merge of LFM3-1.7B and LFM3-VL-2B), writes, uses tools, looks at the screen and clicks. Nothing leaves the machine
+- 🛰️ **[Vergilius](https://github.com/ArtyomITA/vergilius)**, an open source OSINT emergency assistant for modest PCs. It runs on my own model, **[Liquid Fusion VL 2B](https://huggingface.co/adriandj3/Liquid-Fusion-VL-2B)**, on a single GTX 1080, and drives a live map with flights, ships, quakes, alerts, public cameras, Meshtastic nodes and public radio receivers (KiwiSDR): you ask in plain words, the way people write in a blackout or a war, and every fact comes back with its source and date. It ties together [Odysseus](https://github.com/ArtyomITA/odysseus) and [ShadowBroker](https://github.com/ArtyomITA/Shadowbroker). The model and your conversations stay on your machine
+- 🧬 **[Liquid Fusion VL 2B](https://huggingface.co/adriandj3/Liquid-Fusion-VL-2B)**, my model and the brain of Vergilius: my merge of LFM3-1.7B and LFM3-VL-2B, repaired, with its own trained vision projector. It writes, calls tools, reads the screen and clicks. Over 9,000 downloads in the last 30 days
 - ⚡ Training and kernels on **Blackwell**: Qwen3.8 Flash-Next with 4 users × 227k tokens on one RTX PRO 6000, exact kernels: **[blackwell6000-qwen3.8-flash-next](https://github.com/ArtyomITA/blackwell6000-qwen3.8-flash-next)**
 - 📘 Wrote the **[NVIDIA GTX 1080 (sm_61) AI Full Guide](https://github.com/ArtyomITA/nvidia-gtx1080-sm61-ai-full-guide)**: everything I made run fast on a 2016 GPU with 8 GB
+- 🔬 **[qwen4-expert-xray](https://github.com/ArtyomITA/qwen4-expert-xray)**: which of the 256 experts of Qwen4-35B-A3B fire when it writes code, chats or does math, layer by layer. The map that took coding to **27.8 tok/s** on that same 8 GB card
+- 🧮 Pascal kernels with bit-identical output: **[Ternary Bonsai 2 9B](https://github.com/ArtyomITA/bonsai2-ternary-pascal)** +51% decode, **[MiniCPM5-2B](https://github.com/ArtyomITA/minicpm5-kernel-pascal)** from 33 to 83 tok/s
 - 🤝 Open to collaboration on inference and training kernels, speculative decoding, other inference engines and local agents
 - 🥽 **[Optimized kernels for VR](https://github.com/ArtyomITA/lfm3-omni-voice-quest3s)**: LFM3-Omni-2B speaks in real time inside a Meta Quest 3S, from 0.56x to **1.17x** real time with llama.cpp. No cloud, no PC, no cable
 - 🎲 Fun fact: my GTX 1080 from 2016 runs a ternary 9B model at **84 tok/s**
@@ -83,15 +88,19 @@
 | stable-diffusion.cpp | [#2202](https://github.com/leejet/stable-diffusion.cpp/pull/2202) LoRA `baked_scale` fix | ![merged](https://img.shields.io/badge/merged-8250df?style=flat-square) |
 | PrismML llama.cpp | [#368](https://github.com/PrismML-Eng/llama.cpp/pull/368) Pascal PQ2_0 mat-vec, +17% | ![merged](https://img.shields.io/badge/merged-8250df?style=flat-square) |
 | vLLM | [#58863](https://github.com/vllm-project/vllm/pull/58863) exact GDN replay commit, adopted in the PR | ![adopted](https://img.shields.io/badge/adopted-4fd6b9?style=flat-square&labelColor=0a1514) |
-| llama.cpp | [#27721](https://github.com/ggml-org/llama.cpp/pull/27721) CUDA graphs on Pascal, up to +75% on MoE | ![open](https://img.shields.io/badge/open-f2c14e?style=flat-square) |
+| llama.cpp | [#27721](https://github.com/ggml-org/llama.cpp/pull/27721) CUDA graphs on Pascal, +40% on MoE, +7% on dense | ![open](https://img.shields.io/badge/open-f2c14e?style=flat-square) |
 
 ### 🤗 Models on Hugging Face
 
 | Model | Downloads (last 30 days) |
 |---|---|
-| [Swift-1.5-Qwen3.8-Flash-Next-MTP](https://huggingface.co/adriandj3/Swift-1.5-Qwen3.8-Flash-Next-MTP-for-GGUF-and-NVFP4) | ![d](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fadriandj3%2FSwift-1.5-Qwen3.8-Flash-Next-MTP-for-GGUF-and-NVFP4&query=%24.downloads&label=&style=flat-square&color=ffcc4d) |
+| [Liquid-Fusion-VL-2B](https://huggingface.co/adriandj3/Liquid-Fusion-VL-2B) | ![d](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fadriandj3%2FLiquid-Fusion-VL-2B&query=%24.downloads&label=&style=flat-square&color=ffcc4d) |
+| [Liquid-Fusion-VL-2B-DSpark](https://huggingface.co/adriandj3/Liquid-Fusion-VL-2B-DSpark) | ![d](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fadriandj3%2FLiquid-Fusion-VL-2B-DSpark&query=%24.downloads&label=&style=flat-square&color=ffcc4d) |
+| [Liquid-Fusion-VL-2B-LiteRT](https://huggingface.co/adriandj3/Liquid-Fusion-VL-2B-LiteRT) | ![d](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fadriandj3%2FLiquid-Fusion-VL-2B-LiteRT&query=%24.downloads&label=&style=flat-square&color=ffcc4d) |
+| [Swift-1.5-Qwen3.8-Flash-Next-MTP](https://huggingface.co/KeytechSRL/Swift-1.5-Qwen3.8-Flash-Next-MTP-for-GGUF-and-NVFP4) | ![d](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FKeytechSRL%2FSwift-1.5-Qwen3.8-Flash-Next-MTP-for-GGUF-and-NVFP4&query=%24.downloads&label=&style=flat-square&color=ffcc4d) |
 | [MiniCPM5-2B-DSpark-FRSpec32k-GGUF](https://huggingface.co/adriandj3/MiniCPM5-2B-DSpark-FRSpec32k-GGUF) | ![d](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fadriandj3%2FMiniCPM5-2B-DSpark-FRSpec32k-GGUF&query=%24.downloads&label=&style=flat-square&color=ffcc4d) |
 | [MiniCPM5-2B-pjev-LoRA](https://huggingface.co/adriandj3/MiniCPM5-2B-pjev-LoRA) | ![d](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fadriandj3%2FMiniCPM5-2B-pjev-LoRA&query=%24.downloads&label=&style=flat-square&color=ffcc4d) |
+| [TernaryPilot-v1-Computer-Browser-Use-LoRA](https://huggingface.co/adriandj3/TernaryPilot-v1-Computer-Browser-Use-LoRA) | ![d](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fadriandj3%2FTernaryPilot-v1-Computer-Browser-Use-LoRA&query=%24.downloads&label=&style=flat-square&color=ffcc4d) |
 | [TernaryPilot-v2-Computer-Browser-Use-LoRA](https://huggingface.co/adriandj3/TernaryPilot-v2-Computer-Browser-Use-LoRA) | ![d](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fadriandj3%2FTernaryPilot-v2-Computer-Browser-Use-LoRA&query=%24.downloads&label=&style=flat-square&color=ffcc4d) |
 | [TernaryDecider-v1-Decision-LoRA](https://huggingface.co/adriandj3/TernaryDecider-v1-Decision-LoRA) | ![d](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fadriandj3%2FTernaryDecider-v1-Decision-LoRA&query=%24.downloads&label=&style=flat-square&color=ffcc4d) |
 
